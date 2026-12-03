@@ -25,7 +25,7 @@ More at [zagkotsis.com](https://zagkotsis.com).
 <!-- yearly:start -->
 | Year | Contributions | Private |
 | --- | ---: | ---: |
-| 2026 | 1,274 | 1,258 |
+| 2026 | 1,280 | 1,264 |
 | 2025 | 54 | 52 |
 | 2024 | 64 | 64 |
 | 2023 | 16 | 16 |
